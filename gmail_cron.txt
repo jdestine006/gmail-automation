@@ -1,0 +1,10 @@
+# Gmail Automation Cron Jobs
+# 
+# Run Gmail automation every 30 minutes
+*/30 * * * * /Users/jdestine/Desktop/python-automate/gmail_api_python/run_gmail_automation.sh
+#
+# Alternative schedules (uncomment the one you prefer):
+# Every 15 minutes: */15 * * * * /Users/jdestine/Desktop/python-automate/gmail_api_python/run_gmail_automation.sh
+# Every hour: 0 * * * * /Users/jdestine/Desktop/python-automate/gmail_api_python/run_gmail_automation.sh
+# Every 2 hours: 0 */2 * * * /Users/jdestine/Desktop/python-automate/gmail_api_python/run_gmail_automation.sh
+# Weekdays at 9 AM: 0 9 * * 1-5 /Users/jdestine/Desktop/python-automate/gmail_api_python/run_gmail_automation.sh

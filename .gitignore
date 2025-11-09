@@ -1,0 +1,52 @@
+# Gmail API Automation - .gitignore
+
+# 🔒 SECURITY - Never commit these sensitive files
+client_secret.json
+token files/
+*.json
+credentials.json
+
+# 🗂️ LOGS - Don't commit log files
+logs/
+*.log
+
+# 🐍 PYTHON - Standard Python ignores
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# 📦 VIRTUAL ENVIRONMENT - Don't commit the virtual environment
+bin/
+include/
+lib/
+lib64/
+share/
+pyvenv.cfg
+
+# 💻 MACOS - System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 🔧 IDE - Editor specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 📝 TEMPORARY FILES
+*.tmp
+*.temp
+*.bak
